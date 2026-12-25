@@ -18,5 +18,5 @@ test('writes the chosen excuse as one newline-terminated line', (t) => {
   assert.match(contents, /^[^\r\n]+\n$/);
   const line = contents.slice(0, -1);
   assert.ok(line.length <= 160);
-  assert.equal(line, 'I got here at eight, but I held the door for the entire night shift.');
+  assert.equal(line, 'I held the door for one guy and out came the whole night shift.');
 });
